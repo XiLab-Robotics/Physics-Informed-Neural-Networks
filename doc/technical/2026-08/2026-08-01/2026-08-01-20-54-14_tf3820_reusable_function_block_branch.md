@@ -4,7 +4,7 @@
 
 This technical document defines a reusable TwinCAT source-package branch for
 `FB_TF3820TransmissionErrorPredictor` in the external
-`TwinCAT-TF3820-StandaloneModelTest` submodule.
+`PINNs-Preliminary-Tests-CamLab` submodule.
 
 The current `main` branch is intentionally a complete TwinCAT solution. It
 contains the PLC application, Drive Manager project, TwinSAFE project, Scope
@@ -122,7 +122,7 @@ inside its PLC project, for example:
 
 ```powershell
 git submodule add -b standalone-function-block `
-  https://github.com/XiLab-Robotics/TwinCAT-TF3820-StandaloneModelTest.git `
+  https://github.com/XiLab-Robotics/PINNs-Preliminary-Tests-CamLab.git `
   "MotorController/CamLabPLC/FB_TF3820TransmissionErrorPredictor"
 ```
 

@@ -38,7 +38,7 @@ GitHub currently reports this parent repository as public and the two existing w
 Current, linear, source-confirmed gitlink baselines:
 
 - PINNs `reference/codes/TestRig`: `8e99c6ad9e5c4653c27be6cc29a9abe5f781f9c6` -> `XiLab-Robotics/TestRig/4026@6f7c4cec85f9a28563a9d4d7d8a27c43ce20eb2d` (175 commits ahead, zero behind).
-- PINNs `reference/codes/TwinCAT_TF3820_StandaloneModelTest`: `a50aed6626333e44abf8968e64742b4c47aa1bd2` -> `XiLab-Robotics/TwinCAT-TF3820-StandaloneModelTest/main@9c07180b430cf6d156d441b31a091392c505477c` (263 commits ahead, zero behind).
+- PINNs `reference/codes/TwinCAT_TF3820_StandaloneModelTest`: `a50aed6626333e44abf8968e64742b4c47aa1bd2` -> `XiLab-Robotics/PINNs-Preliminary-Tests-CamLab/main@9c07180b430cf6d156d441b31a091392c505477c` (263 commits ahead, zero behind).
 - Preserve `.gitmodules` URLs/branches: they already name the correct `4026` and `main` upstreams.
 - Preserve the other four imported reference/code-style submodule pins without unrequested upstream tracking changes.
 - **Do not modify** TestRig `4026` or its nested standalone reusable gitlink `b95fb45d04c58a814ec4be0879a0e08f637a275f`; standalone reusable branch HEAD `09bc3606c8248cd7cdf4bf163fdd402e913edd4f` is not interchangeable with a tested Build or active runtime.

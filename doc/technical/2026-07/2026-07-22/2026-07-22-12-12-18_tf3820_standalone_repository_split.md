@@ -14,11 +14,11 @@ while the PLC smoke-test project becomes a reusable TwinCAT artifact.
 The external repository is:
 
 ```text
-XiLab-Robotics/TwinCAT-TF3820-StandaloneModelTest
+XiLab-Robotics/PINNs-Preliminary-Tests-CamLab
 ```
 
 ```text
-https://github.com/XiLab-Robotics/TwinCAT-TF3820-StandaloneModelTest
+https://github.com/XiLab-Robotics/PINNs-Preliminary-Tests-CamLab
 ```
 
 ## Technical Approach
