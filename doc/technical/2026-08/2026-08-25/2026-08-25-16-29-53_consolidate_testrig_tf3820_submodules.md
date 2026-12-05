@@ -18,7 +18,7 @@ reference/codes/TestRig
   XiLab-Robotics/TestRig branch 4026
 
 reference/codes/TwinCAT_TF3820_StandaloneModelTest
-  XiLab-Robotics/TwinCAT-TF3820-StandaloneModelTest branch main
+  XiLab-Robotics/PINNs-Preliminary-Tests-CamLab branch main
 ```
 
 The verified remote targets at planning time are:

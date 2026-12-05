@@ -146,7 +146,7 @@ reference/codes/TwinCAT_TF3820_StandaloneModelTest/
 That path is a Git submodule backed by:
 
 ```text
-https://github.com/XiLab-Robotics/TwinCAT-TF3820-StandaloneModelTest
+https://github.com/XiLab-Robotics/PINNs-Preliminary-Tests-CamLab
 ```
 
 Initialize or refresh it after cloning the main repository with:
@@ -284,3 +284,8 @@ ONNX -> JSON + PLCopenXML -> Machine Learning Server -> FB_MlSvrPrediction
 For tight online TE compensation, the deterministic `TF38x0` path remains the
 first implementation target until the asynchronous server path is explicitly
 benchmarked against the PLC timing budget.
+
+## Repository Naming
+
+See the [CamLab repository rename note](../../../technical/2026-12/2026-12-05/2026-12-05-13-04-49_camlab_repository_rename.md)
+for the canonical GitHub URL and preserved submodule pin.
